@@ -1,0 +1,5 @@
+invoice_id;supplier;amount;is_approved;payment_date
+RE-001;Alpha GmbH;800,00;Ja;20.11.2026
+RE-002;Beta AG;3500,00;Nein;21.11.2026
+RE-003;Gamma KG;1990,00;Ja;23.11.2026
+RE-002;Beta AG;3500,00;Nein;21.11.2026
